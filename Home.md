@@ -1,8 +1,10 @@
 # Welcome to the Talks wiki!
 
-## Formats for user group gatherings (meet ups)
+## Formats for user group gatherings / meet ups
 
-### Classic: Main speaker + 2 x lightning talks
+### Classic
+
+Main speaker + lightning talks
 
 Used by:
 - Rust Bay Area
